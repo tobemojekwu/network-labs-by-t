@@ -31,7 +31,7 @@ See [completion report](COMPLETION_REPORT.md) for the audit and outstanding work
 
 ## AI assistance and evidence attribution
 
-I used OpenAI Codex on 7 December 2026 to help with difficult coding and debugging, improve script readability, check commands and links, and assist with source research and documentation. Codex ran and recorded the assistant-run tests identified in the weekly notes. I personally confirmed the disposable authenticator check for Week 03 and reported running the Week 07 local exercise. The saved Week 07 transcript is from the assistant-run check. Personal observations and lecturer or peer feedback are identified where available.
+I used OpenAI Codex on 7 December 2026 for limited help on specific tasks. These included a few coding and debugging issues, script readability, checks on some commands and links, and help with parts of the research and documentation. Codex ran and recorded the tests marked as assistant-run in the weekly notes. I personally confirmed the Week 03 disposable authenticator check and reported running the Week 07 local exercise. The saved Week 07 transcript comes from the check Codex ran. Personal observations and lecturer or peer feedback are identified where available.
 
 Goldsmiths sets AI allowances at assessment level. Check the module VLE statement for this portfolio and use any declaration or citation format it specifies. [Goldsmiths guidance on AI in assessment](https://libguides.gold.ac.uk/AI/assessment) and [Goldsmiths guidance on acknowledging AI](https://libguides.gold.ac.uk/AI/referencing).
 
