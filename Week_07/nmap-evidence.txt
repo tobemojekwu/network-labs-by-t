@@ -1,0 +1,12 @@
+WARNING: Could not import all necessary Npcap functions. You may need to upgrade to the latest version from https://npcap.com. Resorting to connect() mode -- Nmap may not function completely
+Local DNS: 127.0.0.1
+Training service: 127.0.0.1:55013
+Training HTTP request: "HEAD / HTTP/1.1" 200 -
+Observed HTTP: 200 BaseHTTP/0.6 Python/3.12.10 text/plain
+Known service: Python HTTPServer with HEAD and GET handlers
+Nmap version: 7.993
+Training HTTP connection closed by client.
+Training HTTP request: "GET / HTTP/1.0" 200 -
+host;hostname;hostname_type;protocol;port;name;state;product;extrainfo;reason;version;conf;cpe
+127.0.0.1;;;tcp;55013;http;open;BaseHTTPServer;Python 3.12.10;syn-ack;0.6;10;cpe:/a:python:python:3.12.10
+Training service stopped.

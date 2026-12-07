@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Wapiti scan report</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+</head>
+<body>
+    <div id="page">
+        <header style="text-align: center">
+        <h2 class="title" style="text-align: center">Wapiti vulnerability report</h2>
+        <h3>Target: http://127.0.0.1:3000/</h3>
+        <p>Date of the scan: Mon, 07 Dec 2026 01:33:10 +0000. Scope of the scan: folder. Crawled pages: 8</p>
+        </header>
+        <hr />
+
+        <h4>Summary</h4>
+        <table class="summary-table" style="background: url('logo_clear.png') no-repeat center;">
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Number of vulnerabilities found</th>
+                </tr>
+            </thead>
+            <tbody id="summary">
+                    <tr>
+                        <td class="small">
+                            Backup file
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Cleartext Submission of Password
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Weak credentials
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            CRLF Injection
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Content Security Policy Configuration
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Cross Site Request Forgery
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            CVE-2024-55591
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Potentially dangerous file
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Command execution
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Path Traversal
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Fingerprint web application framework
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Fingerprint web server
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Htaccess Bypass
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            HTML Injection
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Clickjacking Protection
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            HTTP Strict Transport Security (HSTS)
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            MIME Type Confusion
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            HttpOnly Flag cookie
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Unencrypted Channels
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Inconsistent Redirection
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Information Disclosure - Full Path
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            LDAP Injection
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Log4Shell
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            NS takeover
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Open Redirect
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Reflected Cross Site Scripting
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Secure Flag cookie
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Spring4Shell
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            SQL Injection
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            TLS/SSL misconfigurations
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Server Side Request Forgery
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Stack Trace Disclosure
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Stored HTML Injection
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Stored Cross Site Scripting
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Subdomain takeover
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Blind SQL Injection
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Unrestricted File Upload
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Vulnerable software
+                        </td>
+                        <td class="small text-centered">
+                            0
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Internal Server Error
+                        </td>
+                        <td class="small text-centered">0</td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Resource consumption
+                        </td>
+                        <td class="small text-centered">0</td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Review Webserver Metafiles for Information Leakage
+                        </td>
+                        <td class="small text-centered">0</td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            Fingerprint web technology
+                        </td>
+                        <td class="small text-centered">0</td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            <a href="#addition_type_2">HTTP Methods</a>
+                        </td>
+                        <td class="small text-centered">7</td>
+                    </tr>
+                    <tr>
+                        <td class="small">
+                            TLS/SSL misconfigurations
+                        </td>
+                        <td class="small text-centered">0</td>
+                    </tr>
+            </tbody>
+        </table>
+        <hr />
+        <div id="details">
+                <h3 id="addition_type_2">HTTP Methods</h3>
+                <dl>
+                    <dt>Description</dt>
+                    <dd>While GET and POST are by far the most common methods that are used to access information provided by a web server, HTTP allows several other (and somewhat less known) methods. Some of these can be used for nefarious purposes if the web server is misconfigured.</dd>
+                </dl>
+
+                    <div class="tab-container">
+                        <h4><span class="severity severity-info"></span> Additional found in /chunk-ChpS9ZCw.js</h4>
+                        <nav class="tab-nav">
+                            <a href="#tab-addition-2-0-1" class="tab-link active">Description</a>
+                            <a href="#tab-addition-2-0-2" class="tab-link">HTTP Request</a>
+                            <a href="#tab-addition-2-0-4" class="tab-link">cURL command line</a>
+                            <a href="#tab-addition-2-0-5" class="tab-link">WSTG Code</a>
+                        </nav>
+                        <section id="tab-addition-2-0-1" class="tab-content" style="min-height: 124px;">
+                            <pre>Possible interesting methods (using heuristics) on http://127.0.0.1:3000/chunk-ChpS9ZCw.js: DELETE (200) PATCH (200) POST (200) PUT (200)</pre>
+                        </section>
+                        <section id="tab-addition-2-0-2" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre style="white-space: normal">
+                                    GET /chunk-ChpS9ZCw.js HTTP/1.1
+                                    <br>
+                                    host: 127.0.0.1:3000
+                                    <br>
+                                    connection: keep-alive
+                                    <br>
+                                    user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0
+                                    <br>
+                                    accept-language: en-US
+                                    <br>
+                                    accept-encoding: gzip, deflate, br
+                                    <br>
+                                    accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+                                    <br>
+                            </pre>
+                        </section>
+                        <section id="tab-addition-2-0-4" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>curl &#34;http://127.0.0.1:3000/chunk-ChpS9ZCw.js&#34;</pre>
+                        </section>
+                        <section id="tab-addition-2-0-5" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>[&#39;WSTG-CONF-06&#39;]</pre>
+                        </section>
+                    </div>
+                    <div class="tab-container">
+                        <h4><span class="severity severity-info"></span> Additional found in /chunk-DBPdFzgj.js</h4>
+                        <nav class="tab-nav">
+                            <a href="#tab-addition-2-1-1" class="tab-link active">Description</a>
+                            <a href="#tab-addition-2-1-2" class="tab-link">HTTP Request</a>
+                            <a href="#tab-addition-2-1-4" class="tab-link">cURL command line</a>
+                            <a href="#tab-addition-2-1-5" class="tab-link">WSTG Code</a>
+                        </nav>
+                        <section id="tab-addition-2-1-1" class="tab-content" style="min-height: 124px;">
+                            <pre>Possible interesting methods (using heuristics) on http://127.0.0.1:3000/chunk-DBPdFzgj.js: DELETE (200) PATCH (200) POST (200) PUT (200)</pre>
+                        </section>
+                        <section id="tab-addition-2-1-2" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre style="white-space: normal">
+                                    GET /chunk-DBPdFzgj.js HTTP/1.1
+                                    <br>
+                                    host: 127.0.0.1:3000
+                                    <br>
+                                    connection: keep-alive
+                                    <br>
+                                    user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0
+                                    <br>
+                                    accept-language: en-US
+                                    <br>
+                                    accept-encoding: gzip, deflate, br
+                                    <br>
+                                    accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+                                    <br>
+                            </pre>
+                        </section>
+                        <section id="tab-addition-2-1-4" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>curl &#34;http://127.0.0.1:3000/chunk-DBPdFzgj.js&#34;</pre>
+                        </section>
+                        <section id="tab-addition-2-1-5" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>[&#39;WSTG-CONF-06&#39;]</pre>
+                        </section>
+                    </div>
+                    <div class="tab-container">
+                        <h4><span class="severity severity-info"></span> Additional found in /chunk-DUxhVIAN.js</h4>
+                        <nav class="tab-nav">
+                            <a href="#tab-addition-2-2-1" class="tab-link active">Description</a>
+                            <a href="#tab-addition-2-2-2" class="tab-link">HTTP Request</a>
+                            <a href="#tab-addition-2-2-4" class="tab-link">cURL command line</a>
+                            <a href="#tab-addition-2-2-5" class="tab-link">WSTG Code</a>
+                        </nav>
+                        <section id="tab-addition-2-2-1" class="tab-content" style="min-height: 124px;">
+                            <pre>Possible interesting methods (using heuristics) on http://127.0.0.1:3000/chunk-DUxhVIAN.js: DELETE (200) PATCH (200) POST (200) PUT (200)</pre>
+                        </section>
+                        <section id="tab-addition-2-2-2" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre style="white-space: normal">
+                                    GET /chunk-DUxhVIAN.js HTTP/1.1
+                                    <br>
+                                    host: 127.0.0.1:3000
+                                    <br>
+                                    connection: keep-alive
+                                    <br>
+                                    user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0
+                                    <br>
+                                    accept-language: en-US
+                                    <br>
+                                    accept-encoding: gzip, deflate, br
+                                    <br>
+                                    accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+                                    <br>
+                            </pre>
+                        </section>
+                        <section id="tab-addition-2-2-4" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>curl &#34;http://127.0.0.1:3000/chunk-DUxhVIAN.js&#34;</pre>
+                        </section>
+                        <section id="tab-addition-2-2-5" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>[&#39;WSTG-CONF-06&#39;]</pre>
+                        </section>
+                    </div>
+                    <div class="tab-container">
+                        <h4><span class="severity severity-info"></span> Additional found in /main.js</h4>
+                        <nav class="tab-nav">
+                            <a href="#tab-addition-2-3-1" class="tab-link active">Description</a>
+                            <a href="#tab-addition-2-3-2" class="tab-link">HTTP Request</a>
+                            <a href="#tab-addition-2-3-4" class="tab-link">cURL command line</a>
+                            <a href="#tab-addition-2-3-5" class="tab-link">WSTG Code</a>
+                        </nav>
+                        <section id="tab-addition-2-3-1" class="tab-content" style="min-height: 124px;">
+                            <pre>Possible interesting methods (using heuristics) on http://127.0.0.1:3000/main.js: DELETE (200) PATCH (200) POST (200) PUT (200)</pre>
+                        </section>
+                        <section id="tab-addition-2-3-2" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre style="white-space: normal">
+                                    GET /main.js HTTP/1.1
+                                    <br>
+                                    host: 127.0.0.1:3000
+                                    <br>
+                                    connection: keep-alive
+                                    <br>
+                                    user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0
+                                    <br>
+                                    accept-language: en-US
+                                    <br>
+                                    accept-encoding: gzip, deflate, br
+                                    <br>
+                                    accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+                                    <br>
+                            </pre>
+                        </section>
+                        <section id="tab-addition-2-3-4" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>curl &#34;http://127.0.0.1:3000/main.js&#34;</pre>
+                        </section>
+                        <section id="tab-addition-2-3-5" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>[&#39;WSTG-CONF-06&#39;]</pre>
+                        </section>
+                    </div>
+                    <div class="tab-container">
+                        <h4><span class="severity severity-info"></span> Additional found in /polyfills.js</h4>
+                        <nav class="tab-nav">
+                            <a href="#tab-addition-2-4-1" class="tab-link active">Description</a>
+                            <a href="#tab-addition-2-4-2" class="tab-link">HTTP Request</a>
+                            <a href="#tab-addition-2-4-4" class="tab-link">cURL command line</a>
+                            <a href="#tab-addition-2-4-5" class="tab-link">WSTG Code</a>
+                        </nav>
+                        <section id="tab-addition-2-4-1" class="tab-content" style="min-height: 124px;">
+                            <pre>Possible interesting methods (using heuristics) on http://127.0.0.1:3000/polyfills.js: DELETE (200) PATCH (200) POST (200) PUT (200)</pre>
+                        </section>
+                        <section id="tab-addition-2-4-2" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre style="white-space: normal">
+                                    GET /polyfills.js HTTP/1.1
+                                    <br>
+                                    host: 127.0.0.1:3000
+                                    <br>
+                                    connection: keep-alive
+                                    <br>
+                                    user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0
+                                    <br>
+                                    accept-language: en-US
+                                    <br>
+                                    accept-encoding: gzip, deflate, br
+                                    <br>
+                                    accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+                                    <br>
+                            </pre>
+                        </section>
+                        <section id="tab-addition-2-4-4" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>curl &#34;http://127.0.0.1:3000/polyfills.js&#34;</pre>
+                        </section>
+                        <section id="tab-addition-2-4-5" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>[&#39;WSTG-CONF-06&#39;]</pre>
+                        </section>
+                    </div>
+                    <div class="tab-container">
+                        <h4><span class="severity severity-info"></span> Additional found in /rolldown-runtime-BoHGiXSq.js</h4>
+                        <nav class="tab-nav">
+                            <a href="#tab-addition-2-5-1" class="tab-link active">Description</a>
+                            <a href="#tab-addition-2-5-2" class="tab-link">HTTP Request</a>
+                            <a href="#tab-addition-2-5-4" class="tab-link">cURL command line</a>
+                            <a href="#tab-addition-2-5-5" class="tab-link">WSTG Code</a>
+                        </nav>
+                        <section id="tab-addition-2-5-1" class="tab-content" style="min-height: 124px;">
+                            <pre>Possible interesting methods (using heuristics) on http://127.0.0.1:3000/rolldown-runtime-BoHGiXSq.js: DELETE (200) PATCH (200) POST (200) PUT (200)</pre>
+                        </section>
+                        <section id="tab-addition-2-5-2" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre style="white-space: normal">
+                                    GET /rolldown-runtime-BoHGiXSq.js HTTP/1.1
+                                    <br>
+                                    host: 127.0.0.1:3000
+                                    <br>
+                                    connection: keep-alive
+                                    <br>
+                                    user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0
+                                    <br>
+                                    accept-language: en-US
+                                    <br>
+                                    accept-encoding: gzip, deflate, br
+                                    <br>
+                                    accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+                                    <br>
+                            </pre>
+                        </section>
+                        <section id="tab-addition-2-5-4" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>curl &#34;http://127.0.0.1:3000/rolldown-runtime-BoHGiXSq.js&#34;</pre>
+                        </section>
+                        <section id="tab-addition-2-5-5" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>[&#39;WSTG-CONF-06&#39;]</pre>
+                        </section>
+                    </div>
+                    <div class="tab-container">
+                        <h4><span class="severity severity-info"></span> Additional found in /scripts.js</h4>
+                        <nav class="tab-nav">
+                            <a href="#tab-addition-2-6-1" class="tab-link active">Description</a>
+                            <a href="#tab-addition-2-6-2" class="tab-link">HTTP Request</a>
+                            <a href="#tab-addition-2-6-4" class="tab-link">cURL command line</a>
+                            <a href="#tab-addition-2-6-5" class="tab-link">WSTG Code</a>
+                        </nav>
+                        <section id="tab-addition-2-6-1" class="tab-content" style="min-height: 124px;">
+                            <pre>Possible interesting methods (using heuristics) on http://127.0.0.1:3000/scripts.js: DELETE (200) PATCH (200) POST (200) PUT (200)</pre>
+                        </section>
+                        <section id="tab-addition-2-6-2" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre style="white-space: normal">
+                                    GET /scripts.js HTTP/1.1
+                                    <br>
+                                    host: 127.0.0.1:3000
+                                    <br>
+                                    connection: keep-alive
+                                    <br>
+                                    user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0
+                                    <br>
+                                    accept-language: en-US
+                                    <br>
+                                    accept-encoding: gzip, deflate, br
+                                    <br>
+                                    accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+                                    <br>
+                            </pre>
+                        </section>
+                        <section id="tab-addition-2-6-4" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>curl &#34;http://127.0.0.1:3000/scripts.js&#34;</pre>
+                        </section>
+                        <section id="tab-addition-2-6-5" class="tab-content" style="min-height: 124px; display: none;">
+                            <pre>[&#39;WSTG-CONF-06&#39;]</pre>
+                        </section>
+                    </div>
+                <dl><dt>Solutions</dt><dd>This is only for informational purposes.</dd></dl>
+                <h5>References</h5>
+                <ul>
+                    <li><a href="https://owasp.org/www-project-web-security-testing-guide/stable/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/06-Test_HTTP_Methods">OWASP: HTTP Methods</a></li>
+                </ul>
+                <br />
+                <hr>
+        </div>
+        <footer class="small" id="footer"><a href="https://wapiti-scanner.github.io/" id="wapiti_link">Wapiti 3.3.5</a> &copy; Nicolas SURRIBAS 2006-2026</footer>
+	</div>
+    <script type="text/javascript" src="js/app.js"></script>
+</body>
+</html>

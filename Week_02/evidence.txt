@@ -1,0 +1,15 @@
+Assistant-run local test, 7 December 2026
+Python 3.12.10; cryptography 51.0.1
+Commands run from Week_02 using ..\.venv\Scripts\python.exe.
+
+generate_keys.py (exit 0):
+Keys generated locally
+
+receiver.py (started before sender; exit 0):
+Waiting for sender...
+Decrypted message: Hello from the secure sender! This is confidential.
+
+sender.py (exit 0):
+Encrypted message sent
+
+The receiver and sender output above is from the repeat run after updating the CFB imports. The key-generation output is from the original run. An earlier exchange also succeeded but produced CFB deprecation warnings.

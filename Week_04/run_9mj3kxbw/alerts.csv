@@ -1,0 +1,4 @@
+host,outbound_connections,alert
+demo-A,5,False
+demo-B,75,True
+demo-C,12,False
